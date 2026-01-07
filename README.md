@@ -10,17 +10,28 @@ Desarrollar una aplicación tipo **Trello** que permita la gestión de tareas me
 
 ### Frontend
 
-- **React.js** para la construcción de la interfaz.
-- Implementación de **drag & drop** para mover tarjetas entre columnas.
+- **React.js** para la construcción de la interfaz. (usar Vite o Next.js)
+- Implementación de **drag & drop** para mover tarjetas entre columnas. (TailwindCSS V4 | Libreria de drag and drop a elección)
+- Arquitectura bien definida y patrones de diseño correctamente aplicados.
 
 ### Backend
 
 - **NestJS** con soporte de **WebSocket** para simular la colaboración en tiempo real.
+- Prisma ORM.
 - Uso de **MongoDB** para el almacenamiento de datos.
 - Implementación de **Socket.io** para comunicación bidireccional.
 - **Notificaciones en tiempo real** para reflejar los cambios realizados por otros usuarios.
 
 ---
+
+Typescript para frontend y backend
+
+Requisitos: 
+- Creación de columnas
+- Creación de tarjetas con posibiidad de editar la informacion, eliminar tarjeta, mover tarjeta de una columna a otra (obligatorio) y verticalmente en la misma columna (opcional)
+- Diseño responsive
+- Sincronización en tiempo real y toast de seguimiento de eventos (tarjeta creada, tarjeta movida, tarjeta editada, usuario conectado/desconectado).
+- Buenas practicas de diseño en scroll y escalabilidad de UI ante multiples tarjetas.
 
 ## :mailbox: Funcionalidad Adicional Requerida
 
